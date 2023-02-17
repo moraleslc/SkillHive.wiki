@@ -1,4 +1,4 @@
-![SkillHive_DarkMode](https://github.com/moraleslc/SkillHive/blob/main/2xSkillHive_DarkMode.png?raw=true)
+[![SkillHive_DarkMode](https://github.com/moraleslc/SkillHive/blob/main/2xSkillHive_DarkMode.png?raw=true)](https://github.com/moraleslc/SkillHive/blob/main/Logos/2xSkillHive_DarkMode.png?raw=true)
 
 ## Vission
 Our software project aims to simplify the certification and profession tracking process with a user-friendly platform that includes a customizable dashboard or spreadsheet interface for certification and profession tracking, reminder system, reporting and analytics, and secure data storage.
